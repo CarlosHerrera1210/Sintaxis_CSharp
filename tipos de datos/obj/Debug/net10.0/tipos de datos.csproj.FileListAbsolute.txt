@@ -1,0 +1,14 @@
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\bin\Debug\net10.0\tipos de datos.exe
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\bin\Debug\net10.0\tipos de datos.deps.json
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\bin\Debug\net10.0\tipos de datos.runtimeconfig.json
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\bin\Debug\net10.0\tipos de datos.dll
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\bin\Debug\net10.0\tipos de datos.pdb
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\obj\Debug\net10.0\tipos de datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\obj\Debug\net10.0\tipos de datos.AssemblyInfoInputs.cache
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\obj\Debug\net10.0\tipos de datos.AssemblyInfo.cs
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\obj\Debug\net10.0\tipos de datos.csproj.CoreCompileInputs.cache
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\obj\Debug\net10.0\tipos de datos.dll
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\obj\Debug\net10.0\refint\tipos de datos.dll
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\obj\Debug\net10.0\tipos de datos.pdb
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\obj\Debug\net10.0\tipos de datos.genruntimeconfig.cache
+C:\Users\ch769\OneDrive\Desktop\C# prueva\tipos de datos\obj\Debug\net10.0\ref\tipos de datos.dll
