@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "reto operadores", "reto operadores\reto operadores.csproj", "{6D6007E1-01F4-56AB-8A54-44B44CD81BD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tipos de datos", "tipos de datos\tipos de datos.csproj", "{12227B41-0D89-585B-F5B9-17866DDA66D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6D6007E1-01F4-56AB-8A54-44B44CD81BD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D6007E1-01F4-56AB-8A54-44B44CD81BD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D6007E1-01F4-56AB-8A54-44B44CD81BD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D6007E1-01F4-56AB-8A54-44B44CD81BD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12227B41-0D89-585B-F5B9-17866DDA66D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12227B41-0D89-585B-F5B9-17866DDA66D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12227B41-0D89-585B-F5B9-17866DDA66D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12227B41-0D89-585B-F5B9-17866DDA66D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5347813F-F2E9-4AA9-A308-F750B743E5BA}
+	EndGlobalSection
+EndGlobal

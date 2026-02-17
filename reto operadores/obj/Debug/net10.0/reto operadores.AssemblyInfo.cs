@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("reto operadores")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f95737a5dfac97b35ed14d6c1750985dd973bbea")]
 [assembly: System.Reflection.AssemblyProductAttribute("reto operadores")]
 [assembly: System.Reflection.AssemblyTitleAttribute("reto operadores")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

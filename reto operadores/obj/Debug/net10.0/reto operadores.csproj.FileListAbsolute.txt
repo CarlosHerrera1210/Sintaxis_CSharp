@@ -12,3 +12,18 @@ C:\Users\ch769\OneDrive\Desktop\C# prueva\reto operadores\obj\Debug\net10.0\refi
 C:\Users\ch769\OneDrive\Desktop\C# prueva\reto operadores\obj\Debug\net10.0\reto operadores.pdb
 C:\Users\ch769\OneDrive\Desktop\C# prueva\reto operadores\obj\Debug\net10.0\reto operadores.genruntimeconfig.cache
 C:\Users\ch769\OneDrive\Desktop\C# prueva\reto operadores\obj\Debug\net10.0\ref\reto operadores.dll
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\bin\Debug\net10.0\reto operadores.exe
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\bin\Debug\net10.0\reto operadores.deps.json
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\bin\Debug\net10.0\reto operadores.runtimeconfig.json
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\bin\Debug\net10.0\reto operadores.dll
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\bin\Debug\net10.0\reto operadores.pdb
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\reto operadores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\reto operadores.AssemblyInfoInputs.cache
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\reto operadores.AssemblyInfo.cs
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\reto operadores.csproj.CoreCompileInputs.cache
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\reto operadores.sourcelink.json
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\reto operadores.dll
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\refint\reto operadores.dll
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\reto operadores.pdb
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\reto operadores.genruntimeconfig.cache
+C:\Users\ch769\OneDrive\Desktop\Sintaxis_CSharp\reto operadores\obj\Debug\net10.0\ref\reto operadores.dll
